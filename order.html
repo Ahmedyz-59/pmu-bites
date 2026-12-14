@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Now | PMU Bites</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <span class="uni">
+        <img src="pmu-logo.png" alt="PMU Logo" class="uni-logo">
+        <span class="uni-name">Prince Mohammad Bin Fahd University</span>
+      </span>
+      <span class="site">PMU <b>Bites</b></span>
+    </a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Today's Menu</a></li>
+      <li><a href="track.html">Track Order</a></li>
+      <li><a href="about.html">About & FAQ</a></li>
+      <li><a href="order.html" class="btn-nav active">Order Now</a></li>
+    </ul>
+  </div>
+</header>
+<main class="hscroll">
+<section class="panel-x head-panel" id="step1">
+  <div class="inner">
+    <div class="split">
+      <div class="intro left">
+        <h1>Place Your Order</h1>
+        <p>Three quick steps, then follow your order status.</p>
+      </div>
+      <div class="panel">
+        <h2><span class="n">1</span> Student Information</h2>
+        <div class="fields two">
+          <div class="field"><label for="sid">Student ID</label><input id="sid" form="orderForm" type="text" placeholder="e.g. 202201465" required></div>
+          <div class="field"><label for="sname">Full Name</label><input id="sname" form="orderForm" type="text" placeholder="Your name" required></div>
+          <div class="field"><label for="phone">Mobile Number</label><input id="phone" form="orderForm" type="tel" placeholder="05XXXXXXXX" required></div>
+          <div class="field"><label for="email">University Email</label><input id="email" form="orderForm" type="email" placeholder="id@pmu.edu.sa" required></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#step2" class="next" aria-label="Next">&rarr;</a>
+</section>
+<section class="panel-x " id="step2">
+  <div class="inner">
+    <div class="split2">
+      <div class="panel">
+        <h2><span class="n">2</span> Choose Your Meals</h2>
+        <div class="items two">
+          <div class="item-row">
+            <label><input type="checkbox" form="orderForm" name="item" value="Chicken Kabsa"> Chicken Kabsa <span class="price small">18 SAR</span></label>
+            <input type="number" form="orderForm" name="qty0" min="1" max="10" value="1" aria-label="Quantity of Chicken Kabsa">
+          </div>
+          <div class="item-row">
+            <label><input type="checkbox" form="orderForm" name="item" value="Grilled Chicken Wrap"> Grilled Chicken Wrap <span class="price small">14 SAR</span></label>
+            <input type="number" form="orderForm" name="qty1" min="1" max="10" value="1" aria-label="Quantity of Grilled Chicken Wrap">
+          </div>
+          <div class="item-row">
+            <label><input type="checkbox" form="orderForm" name="item" value="Beef Burger Meal"> Beef Burger Meal <span class="price small">20 SAR</span></label>
+            <input type="number" form="orderForm" name="qty2" min="1" max="10" value="1" aria-label="Quantity of Beef Burger Meal">
+          </div>
+          <div class="item-row">
+            <label><input type="checkbox" form="orderForm" name="item" value="Falafel Sandwich"> Falafel Sandwich <span class="price small">8 SAR</span></label>
+            <input type="number" form="orderForm" name="qty3" min="1" max="10" value="1" aria-label="Quantity of Falafel Sandwich">
+          </div>
+          <div class="item-row">
+            <label><input type="checkbox" form="orderForm" name="item" value="Pasta Alfredo"> Pasta Alfredo <span class="price small">17 SAR</span></label>
+            <input type="number" form="orderForm" name="qty4" min="1" max="10" value="1" aria-label="Quantity of Pasta Alfredo">
+          </div>
+          <div class="item-row">
+            <label><input type="checkbox" form="orderForm" name="item" value="Caesar Salad"> Caesar Salad <span class="price small">13 SAR</span></label>
+            <input type="number" form="orderForm" name="qty5" min="1" max="10" value="1" aria-label="Quantity of Caesar Salad">
+          </div>
+          <div class="item-row">
+            <label><input type="checkbox" form="orderForm" name="item" value="Fresh Orange Juice"> Fresh Orange Juice <span class="price small">7 SAR</span></label>
+            <input type="number" form="orderForm" name="qty6" min="1" max="10" value="1" aria-label="Quantity of Fresh Orange Juice">
+          </div>
+          <div class="item-row">
+            <label><input type="checkbox" form="orderForm" name="item" value="Spanish Latte"> Spanish Latte <span class="price small">12 SAR</span></label>
+            <input type="number" form="orderForm" name="qty7" min="1" max="10" value="1" aria-label="Quantity of Spanish Latte">
+          </div>
+          <div class="item-row">
+            <label><input type="checkbox" form="orderForm" name="item" value="Cheesecake"> Cheesecake <span class="price small">11 SAR</span></label>
+            <input type="number" form="orderForm" name="qty8" min="1" max="10" value="1" aria-label="Quantity of Cheesecake">
+          </div>
+        </div>
+      </div>
+      <form id="orderForm" class="panel summary" action="order.html#step4" method="get">
+        <h2>Payment &amp; Summary</h2>
+        <div class="radio-group">
+          <label class="pay-apple"><input type="radio" name="pay" value="applepay" checked> <span class="ap-badge">Apple&nbsp;Pay</span></label>
+          <label><input type="radio" name="pay" value="card"> Card (Mada / Visa)</label>
+          <label><input type="radio" name="pay" value="cash"> Cash</label>
+        </div>
+        <div class="line"><span>Example: Chicken Kabsa x1</span><span>18 SAR</span></div>
+        <div class="line"><span>Example: Orange Juice x1</span><span>7 SAR</span></div>
+        <div class="line"><span>Subtotal</span><span>25 SAR</span></div>
+        <div class="line fee-pick"><span>Pickup service fee</span><span>3 SAR</span></div>
+        <div class="line fee-car"><span>Car delivery fee</span><span>7 SAR</span></div>
+        <div class="line total t-pick"><span>Total</span><span>28 SAR</span></div>
+        <div class="line total t-car"><span>Total</span><span>32 SAR</span></div>
+      </form>
+    </div>
+  </div>
+  <a href="#step3" class="next" aria-label="Next">&rarr;</a>
+</section>
+<section class="panel-x " id="step3">
+  <div class="inner">
+    <div class="panel">
+        <h2><span class="n">3</span> How do you want to get your order?</h2>
+        <div class="method">
+          <label class="m-opt"><input type="radio" name="method" id="m-pickup" value="pickup" form="orderForm" checked>
+            <span><b>Pick up from Food Court <em class="fee-tag">+3 SAR</em></b><small>Collect your order from the Food Court counter</small></span></label>
+          <label class="m-opt"><input type="radio" name="method" id="m-car" value="car" form="orderForm">
+            <span><b>Deliver to my car <em class="fee-tag">+7 SAR</em></b><small>A runner brings it to your parking spot</small></span></label>
+        </div>
+
+        <div class="pickup-box">
+          <div class="fields two">
+            <div class="field"><label for="ptime">Pickup Time</label>
+              <select id="ptime" form="orderForm"><option>As soon as possible</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option></select></div>
+            <div class="field"><label for="pnotes">Notes (optional)</label><input id="pnotes" form="orderForm" type="text" placeholder="e.g. no onions"></div>
+          </div>
+          <p class="hint-line">Show your order number at the Food Court counter to collect your meal.</p>
+        </div>
+
+        <div class="car-box">
+          <div class="fields">
+            <div class="field"><label>Parking Side</label>
+              <div class="chips">
+                <label><input type="radio" name="side" value="Right" form="orderForm"> Right</label>
+                <label><input type="radio" name="side" value="Left" form="orderForm"> Left</label>
+              </div></div>
+            <div class="field"><label>Row</label>
+              <div class="chips">
+                <label><input type="radio" name="row" value="1" form="orderForm"> 1st</label>
+                <label><input type="radio" name="row" value="2" form="orderForm"> 2nd</label>
+                <label><input type="radio" name="row" value="3" form="orderForm"> 3rd</label>
+              </div></div>
+            <div class="field"><label for="spot">Parking Spot Number</label><input id="spot" form="orderForm" type="number" min="1" max="300" placeholder="e.g. 24"></div>
+            <div class="field"><label for="time">Delivery Time</label>
+              <select id="time" form="orderForm"><option>As soon as possible</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option></select></div>
+            <div class="field"><label for="carmodel">Car Model &amp; Color</label><input id="carmodel" form="orderForm" type="text" placeholder="e.g. White Toyota Camry"></div>
+            <div class="field"><label for="plate">Plate Number</label><input id="plate" form="orderForm" type="text" placeholder="e.g. ABC 1234"></div>
+          </div>
+        </div>
+        <button type="submit" form="orderForm" class="btn btn-primary confirm">Confirm Order &rarr;</button>
+    </div>
+  </div>
+  <a href="#step4" class="next" aria-label="Next">&rarr;</a>
+</section>
+<section class="panel-x head-panel" id="step4">
+  <div class="inner">
+    <div class="intro"><h1>Order Status</h1><p>Follow your order from the kitchen until it reaches you</p></div>
+    <div class="order-box">
+      <div><small>Order Number</small><b>#PMU-20481</b></div>
+      <div><small>Status</small><b class="live">Preparing</b></div>
+      <div><small>Estimated Time</small><b>~ 12 min</b></div>
+    </div>
+    <ul class="timeline h">
+      <li class="done"><h3>Order Received</h3><p>The kitchen received your order.</p></li>
+      <li class="now"><h3>Preparing</h3><p>Your meal is being prepared now.</p></li>
+      <li><h3>Ready / Out for Delivery</h3><p>Ready at the Food Court counter, or the runner is on the way to your car.</p></li>
+      <li><h3>Delivered</h3><p>Enjoy your meal!</p></li>
+    </ul>
+    <p class="status-note"><a href="track.html" class="btn btn-green">Open Full Tracking</a></p>
+  </div>
+  <a href="#end" class="next" aria-label="Next">&rarr;</a>
+</section>
+<section class="panel-x footer-panel" id="end">
+  <div class="inner">
+    <div class="foot-grid">
+      <div>
+        <h4>PMU Bites</h4>
+        <p>A student food e-service for Prince Mohammad Bin Fahd University. We connect students with the campus kitchen and deliver meals straight to their cars.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="menu.html">Today's Menu</a></li>
+          <li><a href="order.html">Place an Order</a></li>
+          <li><a href="track.html">Track Order</a></li>
+          <li><a href="about.html">About &amp; FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service Hours</h4>
+        <ul><li>Sunday – Thursday</li><li>7:30 AM – 4:00 PM</li><li>Al Khobar, Saudi Arabia</li></ul>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 PMU Bites – Student Project (B2C E-Service). Not an official university website.</p>
+  </div>
+</section>
+</main>
+<nav class="dots"><a href="#step1"></a><a href="#step2"></a><a href="#step3"></a><a href="#step4"></a><a href="#end"></a></nav>
+<div class="hint">Scroll sideways &rarr;</div>
+</body>
+</html>
