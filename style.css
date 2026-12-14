@@ -329,3 +329,13 @@ main:has(#m-car:checked) .fee-pick,main:has(#m-car:checked) .t-pick{display:none
   .panel-x .grid-3 .body p{font-size:.8rem}
   .panel-x .grid-3 .foot{flex-wrap:wrap;gap:6px}
 }
+
+/* ===== Vertical layout on all screens ===== */
+html,body{height:auto}
+body{overflow:auto;display:block}
+header{position:sticky;top:0}
+.hscroll{display:block;overflow:visible;height:auto;scroll-snap-type:none}
+.panel-x{width:100%;height:auto;flex:none;display:block;overflow:visible;padding:0}
+.panel-x .inner{padding:60px 0}
+.panel-x.hero .inner{padding:80px 0}
+.next,.dots,.hint{display:none !important}
