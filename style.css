@@ -339,3 +339,6 @@ header{position:sticky;top:0}
 .panel-x .inner{padding:60px 0}
 .panel-x.hero .inner{padding:80px 0}
 .next,.dots,.hint{display:none !important}
+.site{display:flex;align-items:center;gap:8px}
+.site-icon{height:40px;width:40px}
+@media (max-width:900px){.site-icon{height:32px;width:32px}}
